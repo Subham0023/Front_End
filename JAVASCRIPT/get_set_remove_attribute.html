@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get, Set & Remove Attribute</title>
+
+
+    <style>
+        img {
+            height: 400px;
+            width: 600px;
+        }
+
+        #btn {
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<!-- for link -->
+
+<!-- <body>
+    <a id="link" href="https://www.example.com">Go to example</a>
+    <br>
+    <div id="btn">
+        <button onclick="addAtt()">Add Attribute</button>
+        <button onclick="showAtt()">Show Attribute</button>
+        <button onclick="removeAtt()">remove Attribute</button>
+    </div>
+    <script>
+        let link = document.getElementById("link");
+
+        function addAtt() {
+            link.setAttribute("href", "https://www.google.com");
+            link.textContent = "Go to Google";
+        }
+        function showAtt() {
+            let url = link.getAttribute("href");
+            alert("The href is: " + url);
+        }
+        function removeAtt() {
+            link.removeAttribute("href");
+            alert("The 'href' was removed.");
+        }
+    </script>
+</body> -->
+
+<body>
+    <img src="./pexels-marcin-jozwiak-199600-13835514.jpg" alt="">
+    <br>
+    <button onclick="addAtt()">Add Attribute</button>
+    <button onclick="showAtt()">Show Attribute</button>
+    <button onclick="removeAtt()">remove Attribute</button>
+
+    <script>
+        let link = document.querySelector("img");
+
+        function addAtt() {
+            link.setAttribute("src", "https://img.freepik.com/free-photo/closeup-scarlet-macaw-from-side-view-scarlet-macaw-closeup-head_488145-3540.jpg?semt=ais_hybrid&w=740&q=80");
+            link.textContent = "Go to Google";
+        }
+        function showAtt() {
+            let url = link.getAttribute("src");
+            alert("The href is: " + url);
+        }
+        function removeAtt() {
+            link.removeAttribute("src");
+            alert("The 'src' was removed.");
+        }
+    </script>
+</body>
+
+</html>

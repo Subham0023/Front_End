@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Intro to Css</title>
+
+    <!-- External CSS -->
+    <!-- <link rel="stylesheet" href="style.css"> -->
+    <!-- Internal css -->
+    <!-- When internal and inline css is used inline gets most priority rather than internal  and last priority is given to external css-->
+    <!-- <style>
+        p {
+            color: brown;
+            background-color: bisque;
+        }
+    </style> -->
+    <style>
+        /* group selector */
+        h1,
+        p {
+            font-style: italic;
+            background-color: white;
+            color: black;
+        }
+
+        /* Universal Selector */
+        * {
+            background-color: black;
+            color: white;
+        }
+
+        /* tag selector */
+        h1 {
+            font-size: 80px;
+        }
+
+        /* id selector */
+        #para {
+            color: antiquewhite;
+            background-color: blueviolet;
+            text-decoration: underline;
+        }
+
+        /* class Selector */
+        /* in class selector you can have multiple name givens to a same class but you cannot give multiple names to same id */
+        /* like class=".ypara .upara" */
+        .ypara {
+            color: yellow;
+            background-color: blue;
+        }
+
+        #div1 {
+            font-size: 25px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Heading</h1>
+    <!-- Inline css -->
+    <div id="div1">
+        <p>Hello</p>
+        <p style="color: blue;background-color: aqua;">Para 1</p>
+        <p class="ypara">Para 1</p>
+        <p id="para">Para 1</p>
+        <p class="ypara">Para 1</p>
+        <p>Para 1</p>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select,textarea,fieldset and legend in forms</title>
+</head>
+
+<body>
+    <h1>A Basic Form:</h1>
+    <hr>
+    <form>
+        <!-- fieldset is used to create a group and wrap it in a box and  legend is used to give name to the box-->
+        <fieldset>
+            <legend>Personal Details:</legend>
+            <label for="Username">Username:</label>
+            <input type="text" id="Username" name="Username" placeholder="Enter your username"><br><br>
+
+
+            <!-- Select -> dropdown -->
+            <label for="skill">Select a skill:</label>
+            <select name="skills" id="skill">
+                <option value="html">HTMl</option>
+                <option value="Css">CSS</option>
+                <option value="js">JS</option>
+            </select><br><br>
+        </fieldset>
+        <!-- Textarea -->
+
+        <br>
+        <br>
+
+        <fieldset>
+            <legend>Comments:</legend>
+            <label for="textarea">Enter your comment:</label>
+            <textarea id="textarea" rows="3" cols="20" name="comment"
+                placeholder="Enter some comment here"></textarea><br><br>
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>

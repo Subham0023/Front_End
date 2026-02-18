@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Validation</title>
+</head>
+
+<body>
+    <form>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" placeholder="Enter your name"
+            pattern="^[A-Za-z]{2,40}$"><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" name="email" id="email" pattern="^[A-za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$"
+            placeholder="Enter your email"><br><br>
+        <!-- + @ -> is basically concanting the string -------  +\. -> to remove the special powers of dot and just use as it is otherwise dot is used to take any number of character as input -->
+
+        <!-- Subhamdas@kodnest.com -> .+@kodenst+\.[A-Za-z]{2,} -->
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>

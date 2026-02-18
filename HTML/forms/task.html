@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms task</title>
+</head>
+
+<body>
+    <h1>Student Information Form</h1>
+    <form>
+        <!-- Personal Information -->
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name"><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="name" name="email"><br><br>
+
+            <label for="Password">Password:</label>
+            <input type="password" name="password" id="Password"><br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob"><br><br>
+
+            <label for="ta">Short Bio:</label><br>
+            <textarea placeholder="Tell about Yourself"></textarea><br><br>
+        </fieldset><br>
+
+        <!-- Gender -->
+
+        <fieldset>
+            <legend>Gender</legend>
+
+            <label>
+                <input type="radio" name="Gender" value="Male">Male
+            </label><br>
+            <label>
+                <input type="radio" name="Gender" value="Female">Female
+            </label><br>
+            <label>
+                <input type="radio" name="Gender" value="Other">Other
+            </label><br>
+
+        </fieldset><br>
+
+        <!-- Area of interest -->
+
+        <fieldset>
+            <legend>Area of Interest</legend>
+
+            <label>
+                <input type="checkbox" name="Web Development" value="Web Development">Web Development
+            </label><br>
+
+            <label>
+                <input type="checkbox" name="Artificial Intetlligence" value="Artificial Intetlligence">Artificial
+                Intetlligence
+            </label><br>
+
+            <label>
+                <input type="checkbox" name="Data Science" value="Data Science">Data Science
+            </label><br>
+
+        </fieldset><br>
+
+        <!-- Programming skill level -->
+
+        <fieldset>
+            <legend>Programming Skill Level</legend>
+            <label>Rate your skill(0 to 10):</label><br>
+            <input type="range" name="skill level" value="range">
+        </fieldset><br>
+
+        <!-- Upload your photo -->
+
+        <fieldset>
+            <legend>Upload Your Photo</legend>
+            <input type="file" name="file">
+        </fieldset><br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</body>
+
+</html>

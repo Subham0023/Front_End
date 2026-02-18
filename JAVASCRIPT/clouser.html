@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clouser</title>
+</head>
+
+<body>
+    <script>
+        function x() {
+            let a = 10;
+            return function y() {
+                console.log(a);
+            }
+        }
+        let res = x();
+        console.log(res);
+        res();
+        // this is closure storing the parent class value after the value is gone.
+    </script>
+</body>
+
+</html>

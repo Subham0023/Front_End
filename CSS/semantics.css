@@ -1,0 +1,38 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: rgb(234, 223, 185);
+  color: rgb(151, 35, 58);
+  line-height: 1.6;
+}
+
+header {
+  background-color: rgb(171, 194, 248);
+  color: rgb(91, 4, 21);
+  font-weight: bold;
+  font-size: 26px;
+  text-align: center;
+  padding: 1rem;
+}
+
+nav ul {
+  background-color: rgb(164, 187, 241);
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin-top: 0.5rem;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}

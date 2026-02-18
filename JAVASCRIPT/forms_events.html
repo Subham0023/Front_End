@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms & Input Events</title>
+</head>
+
+<body>
+    <h1>Forms & Input Events Demo</h1>
+    <form id="myform">
+        <label>Enter Your Name:</label>
+        <br>
+        <input type="text" id="myInput" placeholder="Type something...">
+        <br>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+
+    <script>
+        let ip = document.getElementById('myInput');
+
+        // submit
+
+        document.querySelector('#myform').addEventListener('submit', (event) => {
+            event.preventDefault(); //prevents form from reloading
+            console.log('Form Submitted');
+        });
+
+        //change
+
+        ip.addEventListener('change', (event) => {
+            console.log(`value changed to : ${event.target.value}`);
+        });
+
+        // focus
+
+        ip.addEventListener('focus', () => {
+            console.log('input field focused');
+        });
+
+        // blur
+
+        ip.addEventListener('blur', () => {
+            console.log('Input field lost focus');
+        })
+
+        // input
+
+        ip.addEventListener('input', () => {
+            console.log(`Current Value: ${event.target.value}`)
+        })
+    </script>
+</body>
+
+</html>

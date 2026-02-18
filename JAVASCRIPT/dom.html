@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM JS</title>
+</head>
+
+<body>
+    <h1 id="heading">Hello All</h1>
+    <p class="para">This is a paragraph.</p>
+    <p class="para">This is a paragraph.</p>
+    <p class="para">This is a paragraph.</p>
+    <ul>
+        <li>Item 1</li>
+        <li>Item 2</li>
+    </ul>
+    <button onclick="change()">Click Me</button>
+    <script>
+        function change() {
+            document.getElementById("heading").innerText = "Hello Everyone!!!"; // --> innerText modifies the text in the html.
+
+            document.getElementById("heading").innerHTML = "<i>Hello, How are you!!!</i>"; // --> innerHTML modifies the html element.
+
+            b = document.querySelector("body"); // query selector --> Only selects the first element 
+
+            // b = document.querySelector("body"); // query selector all-->  Selects all the element from the file with same tag.
+
+            b.style.color = "white";
+            b.style.background = "black";
+            p = document.getElementsByClassName("para");
+            p[0].style.color = "red";
+            p[1].style.background = "green";
+            p[2].innerHTML = "<i>Italics.</i>"
+
+            // To give same properties to all elements
+            // p.forEach((p1) => console.log(p.style.color = "red"));
+
+        }
+
+    </script>
+</body>
+
+</html>

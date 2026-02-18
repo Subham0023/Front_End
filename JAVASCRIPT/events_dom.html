@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events dom</title>
+    <style>
+        #box {
+            height: 100px;
+            width: 200px;
+            margin: 20px;
+            padding-top: 65px;
+            text-align: center;
+            border: 5px solid black;
+            background-color: beige;
+            color: brown;
+            font-weight: bold;
+        }
+
+        body {
+            height: 1000px;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="box">Click and hover on me!</div>
+    <button id="btn">Click Me</button>
+    <br>
+    <br>
+    <br>
+    <br>
+    <p><b>Type Here:</b></p>
+    <input type="text" id="ip" placeholder="Start Typing">
+    <br>
+    <p>Key currently being pressed and released:</p>
+    <div id="keyboard">text</div>
+    <div id="keyboard1">text</div>
+    <div id="keyboard2">text</div>
+    <script>
+
+        // Mouse Events
+        const b = document.getElementById("box");
+
+        // changes color of box when it is clicked single time
+        b.addEventListener("click", () => {
+            b.style.backgroundColor = "red";
+            b.style.color = "yellow";
+        });
+
+        // changes color of the box when button is clicked two times
+        document.getElementById("btn").addEventListener("dblclick", () => {
+            b.style.backgroundColor = "pink";
+        });
+
+        // changes color when the mouse is hovered
+        b.addEventListener("mouseover", () => {
+            b.style.backgroundColor = "green";
+        });
+
+        // changes color to as it is when everything was started
+        b.addEventListener("mouseout", () => {
+            b.style.backgroundColor = "beige";
+        });
+
+        // gives the position of mouse in console when ever the mouse is hovered
+        b.addEventListener("mousemove", (event) => {
+            // console.log(`Mouse Position: ${event.clientX}, ${event.clientY}`);
+
+            b.innerText = `X: ${event.offsetX}, Y: ${event.offsetY}`;
+        })
+
+
+
+
+        // Keyboard Events
+        i = document.getElementById("ip");
+
+        // Shows which key is pressed on console
+        i.addEventListener("keydown", (event) => {
+            console.log(`Key Pressed: ${event.key}`);
+            document.getElementById("keyboard").innerText = `Key Pressed: ${event.key}`;
+        });
+
+        // Shows which key is released on console
+        i.addEventListener("keyup", (event) => {
+            console.log(`Key Released: ${event.key}`);
+            document.getElementById("keyboard1").innerText = `Key Released: ${event.key}`;
+
+        })
+
+        // It shows the characters which are placed no special characters
+        i.addEventListener("keypress", (event) => {
+            console.log(`Key Pressed(Character): ${event.key}`);
+            document.getElementById("keyboard2").innerText = `Key Pressed(Character): ${event.key}`;
+
+        })
+
+
+
+        // Windows Event
+
+        // It appears when the page is completely
+        document.addEventListener("DOMContentLoaded", () => {
+            console.log("DOM content Loaded");
+        })
+
+        // It shows in console when the window is resized
+        window.addEventListener("resize", () => {
+            console.log("Window Resized");
+        })
+
+        // It shows in console whent the window is scrolled
+        window.addEventListener("scroll", () => {
+            console.log("Window Scrolled");
+        })
+    </script>
+</body>
+
+</html>

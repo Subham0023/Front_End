@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form validation</title>
+</head>
+
+<body>
+    <form>
+        <label>Username:</label>
+        <input type="text" id="username">
+        <br>
+        <br>
+        <label>Email:</label>
+        <input type="Email" id="Email">
+        <br>
+        <br>
+        <label>Password:</label>
+        <input type="text" id="pass">
+        <br>
+        <p style="color: red;" id="error"></p>
+        <input type="submit" value="submit">
+    </form>
+
+    <script>
+        f = document.querySelector('form');
+        f.addEventListener('submit', (event) => {
+            event.preventDefault(); // It is used so that the page is not reloaded when submit button is clicked
+            let un = document.getElementById('username').value.trim();//trim is used to trim starting and ending part of the string so that no spaces are present
+            // regex: only lettes,numbers and underscores
+            let regex = /^[a-zA-Z0-9]+$/ //whenever you use regex in js use // not ""
+            if (un === "") {
+                // alert("Cannot enter empty string");
+                document.getElementById("error").innerText = "Cannot enter empty string";
+
+            } else if (un.length < 2) {
+                alert("Length cannot be less than 2 characters");
+            } else if (un.length > 30) {
+                alert("Length cannot be greater than 30 characters");
+            } else if (!regex.test(un)) {
+                //test is used to check whether it follows the regex or not.
+                alert("only lettes,numbers and underscores are allowed.")
+            } else {
+                alert("Name valid");
+            }
+            let email = document.getElementById('Email').value.trim();
+            let emailregex = /^[a-zA-Z0-9._-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}^/;
+
+            if (!emailregex.test(email)) {
+                alert("Invalid email");
+            } else {
+                alert("Valid email");
+            }
+
+            // atleast one letter, atleast one digit 
+            // atleast one special characters from @$!%*?&/Minimum length - 8 and max length - 15
+
+            let pass = document.getElementById('pass').value;
+            let passregex = /^(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$/;
+            if (!passregex.test(pass)) {
+                alert("Password must be at least 8 characters long and include at least one letter and one number.");
+            } else {
+                alert("Password is valid");
+            }
+        });
+    </script>
+</body>
+
+</html>

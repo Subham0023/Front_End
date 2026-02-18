@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validation Regex</title>
+</head>
+
+<body>
+    <form>
+        <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username" placeholder="Enter your name"
+            pattern="^[A-Za-z]{2,40}$"><br><br>
+
+        <!-- ^ -> is for starting of string -->
+        <!-- [A-za-z] -> is for what is in the string -->
+        <!-- {2-40} -> 2 is minimum length of string and 40 is maximum -->
+        <!-- $ -> is for ending the string -->
+
+        <!-- for title case -->
+        <!-- pattern="^[A-Z]{1}[a-z]{1,}$" -->
+        <!-- if we leave the max value part empty we can enter infinite numbers -->
+
+
+        <!-- for full name -->
+        <!-- <label for="username">Username:</label><br>
+        <input type="text" id="username" name="username" placeholder="Enter your name"
+            pattern="^[A-Za-z]{2,40}[ ]{1}[A-Za-z]{1,20}$"><br><br> -->
+
+        <label for="phone">Phone:</label>
+        <input type="text" id="phone" name="phone" pattern="^\d{3}-\d{3}-\d{4}$"
+            title="format for phone number is 123-456-7890"><br><br>
+        <!--123-456-7890
+        ^ - start
+        \d - digits (0,9)
+        {3} - length of string
+        - -> for hyphen in phone number 
+         -->
+
+        <!-- pattern="^+\d{2}\d{3}-\d{3}-\d{4}$" -->
+
+        <button type="submit">Submit</button>
+    </form>
+</body>
+
+</html>

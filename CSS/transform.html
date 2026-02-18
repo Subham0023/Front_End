@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform + Animation</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            /* transition: width 3s, height 5s; */
+        }
+
+        .box:hover {
+            /* two values of transform cannot be used at the same time */
+            cursor: pointer;
+            /* width: 300px;
+            height: 200px; */
+
+            /* -------------------------------------TRANSLATE---------------------------------- */
+            /* transform: translate(100px, 50px); */
+            /* first(0) is x axis and second(50) is y axis */
+            /* if you give negative value it will go up and positive value means it will go up  (for y axis) */
+            /* if you give negative value it will go left and positive value means it will go right  (for x axis) */
+            /* It can take one value as well as two values */
+
+            /* -------------------------------------SCALE---------------------------------- */
+
+            /* transform: scale(2); */
+            /* Only takes a single value  and positive value*/
+
+            /* -------------------------------------ROTATE---------------------------------- */
+
+            transform: rotate(45deg);
+            /* +ve value for clockwise movement and -ve value for anti-clockwise movement */
+
+
+            /* -------------------------------------SKEW---------------------------------- */
+            /* transform: skew(-10deg, 0deg); */
+
+            /* takes two values and one is x axis and one is y axis and can also take one value.
+            Its job is two slant the box.
+            takes both -ve and +ve values */
+
+            /* -----------------------------------TRANSITION---------------------------------- */
+            transition: 4s ease;
+
+            /* ease -> means it will start slow middle it will go fast and in the end it will be fast */
+
+            /* -----------------------------------TRANSFORM-ORIGIN---------------------------------- */
+
+            transform-origin: bottom right;
+            transform: rotate(45deg);
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+    <br>
+
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation CSS</title>
+    <style>
+        .d1 {
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+            color: white;
+            background-color: brown;
+            animation: colorchange;
+            animation-duration: 5s;
+            animation-iteration-count: 10;
+        }
+
+        .d2 {
+            height: 100px;
+            width: 100px;
+            padding: 10px;
+            color: white;
+            background-color: purple;
+            animation: fadeIn;
+            animation-duration: 2s;
+            animation-timing-function: ease-in;
+        }
+
+        @keyframes colorchange {
+            /* from {
+                background-color: red
+            }
+
+            to {
+                background-color: green;
+            } */
+
+            0% {
+                background-color: red
+            }
+
+            50% {
+                background-color: cyan
+            }
+
+            100% {
+                background-color: green
+            }
+        }
+
+        @keyframes fadeIn {
+            0% {
+                opacity: 0
+            }
+
+            100% {
+                opacity: 1
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="d1">SUBHAM</div>
+    <div class="d2">DAS</div>
+</body>
+
+</html>

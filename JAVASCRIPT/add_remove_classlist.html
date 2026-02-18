@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add and remove classlist</title>
+    <style>
+        .highlight {
+            background-color: aqua;
+            color: blue;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <h1 id="text">Welcome to JavaScript</h1>
+    <button onclick="addHigh()">Add Highlight</button>
+    <button onclick="removeHigh()">Remove Highlight</button>
+    <button onclick="toggleHigh()">Toggle Highlight</button>
+    <button onclick="checkHigh()">Check Highlight</button>
+
+    <script>
+        let h = document.getElementById("text");
+        function addHigh() {
+            h.classList.add("highlight");
+        }
+        function removeHigh() {
+            h.classList.remove("highlight");
+        }
+        function toggleHigh() {
+            h.classList.toggle("highlight");
+        }
+        function checkHigh() {
+            if (text.classList.contains("highlight")) {
+                alert("Higlight has been applied.");
+            } else {
+                alert("Higlight has not been applied.");
+            }
+        }
+    </script>
+</body>
+
+</html>
